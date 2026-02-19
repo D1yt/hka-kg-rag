@@ -1,0 +1,27 @@
+[project]
+name = "hka-kg-rag"
+version = "0.1.0"
+description = "Hybride Wissensintegration in RAG-Systemen durch Knowledge-Graphs"
+readme = "README.md"
+requires-python = "==3.11.14"
+dependencies = [
+    "pandas>=2.1.0",
+    "matplotlib>=3.5.0",
+    "jupyter>=1.1.1",
+    # RAG dependencies
+    "langchain>=0.1.0",
+    "langchain-community>=0.3.27",
+    "chromadb>=0.4.22",
+    "sentence-transformers>=2.2.2",
+    # Knowledge Graph dependencies
+    "networkx>=3.2",
+    "spacy>=3.7.0",
+    "numpy<2.0",
+    "en_core_web_sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.7.1/en_core_web_sm-3.7.1-py3-none-any.whl",
+]
+
+[dependency-groups]
+dev = [
+    "nbdev>=2.4.6",
+    "nbstripout>=0.8.2",
+]
